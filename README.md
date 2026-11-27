@@ -37,7 +37,7 @@ User (Streamlit UI)
 ### 2. Clone & Install
 ```bash
 git clone <repo-url>
-cd "Digital Financial Literacy-agent"
+cd "Digital-Financial-Literacy-agent"
 pip install -r requirements.txt
 ```
 
@@ -51,7 +51,7 @@ Edit `.env`:
 IBM_CLOUD_API_KEY=<your_api_key>
 IBM_WATSONX_PROJECT_ID=<your_project_id>
 IBM_WATSONX_URL=https://us-south.ml.cloud.ibm.com
-GRANITE_MODEL_ID=ibm/granite-13b-instruct-v2
+GRANITE_MODEL_ID=ibm/granite-4-h-small
 ```
 
 #### How to get credentials:
@@ -169,7 +169,7 @@ Language is auto-detected from user input, or can be set manually in the sidebar
 | Service | Purpose |
 |---------|---------|
 | **IBM watsonx.ai** | Hosting IBM Granite LLM |
-| **IBM Granite 13B Instruct v2** | Natural language understanding & generation |
+| **IBM Granite 4.0 H Small (granite-4-small)** | Natural language understanding & generation |
 
 > The Lite tier of watsonx.ai provides free API calls within monthly limits — sufficient for development and demonstrations.
 
